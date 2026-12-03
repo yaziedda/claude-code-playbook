@@ -4,6 +4,7 @@ Speaker: Boris Cherny (Member of Technical Staff at Anthropic, Creator of Claude
 Source: [x.com/jmnzdev/status/2127865665017295044](https://x.com/jmnzdev/status/2127865665017295044)
 Duration: 27:52
 Indonesian summary: [README.md](./README.md)
+Indonesian transcript: [TRANSCRIPT_ID.md](./TRANSCRIPT_ID.md)
 
 ---
 
