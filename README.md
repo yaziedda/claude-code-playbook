@@ -2,7 +2,7 @@
 
 Kemarin gua abis nonton talk sekitar 28 menit dari Boris Cherny, engineer di Anthropic yang bikin Claude Code. Isi videonya enak banget diikutin karena dia sama sekali nggak jualan visi AI atau bahas teori model. Dari menit awal sampai habis isinya murni kebiasaan kerja dia sehari-hari bareng tim internal Anthropic (di sesi tanya jawab dia sempet nyebut kalau sekitar 80% orang teknikal di sana pakai Claude Code tiap hari).
 
-Berhubung banyak trik kecil di talk itu yang jarang kebahas di dokumentasi resmi, gua tulis ulang catatannya di repo ini biar gampang dibaca ulang atau di-share ke temen kantor. Buat yang mau baca transkrip lengkapnya per timestamp, udah ada versi Bahasa Indonesia di [TRANSCRIPT_ID.md](./TRANSCRIPT_ID.md) dan versi Inggris aslinya di [TRANSCRIPT.md](./TRANSCRIPT.md). Rekaman video aslinya ada di [postingan X ini](https://x.com/jmnzdev/status/2127865665017295044).
+Berhubung banyak trik kecil di talk itu yang jarang kebahas di dokumentasi resmi, gua tulis ulang catatannya di repo ini biar gampang dibaca ulang atau di-share ke temen kantor. Buat yang mau baca transkrip lengkapnya per timestamp, udah ada versi Bahasa Indonesia di [TRANSCRIPT_ID.md](./TRANSCRIPT_ID.md) dan versi Inggris aslinya di [TRANSCRIPT.md](./TRANSCRIPT.md). Rekaman video aslinya ada di [postingan X ini](https://x.com/jmnzdev/status/2127865665017295044) (atau bisa langsung download mirror MP4-nya di [GitHub Release v1-video](https://github.com/yaziedda/claude-code-playbook/releases/download/v1-video/jmnzdev-2127865665017295044.mp4)).
 
 ## Kenapa tampilannya cuma terminal kosong?
 
